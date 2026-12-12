@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Explore Mode · Compass</title>
+  <rect width="64" height="64" rx="15" fill="#2447fa"/>
+  <circle cx="32" cy="32" r="23" fill="none" stroke="#b7c9ff" stroke-width="2"/>
+  <path d="M32 7.5 37.6 26.4 56.5 32 37.6 37.6 32 56.5 26.4 37.6 7.5 32 26.4 26.4Z" fill="#eaff57" stroke="#141c40" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M32 8 37.6 26.4 32 32 26.4 26.4Z" fill="#ff8063"/>
+  <circle cx="32" cy="32" r="5.2" fill="#141c40"/>
+  <circle cx="32" cy="32" r="1.8" fill="#ffffff"/>
+</svg>
